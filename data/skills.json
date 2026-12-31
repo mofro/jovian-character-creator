@@ -1,0 +1,527 @@
+{
+  "categories": [
+    "Combat",
+    "Technical",
+    "Physical",
+    "Social",
+    "Knowledge",
+    "Space Operations",
+    "Artistic",
+    "Survival"
+  ],
+  "skills": [
+    {
+      "id": "animal-handling",
+      "name": "Animal Handling",
+      "category": "Physical",
+      "complex": false,
+      "description": "Looking after and training animals, and spotting when one is unwell.",
+      "relatedAttributes": ["INF", "KNO"],
+      "specializations": ["Animal Type", "Herding", "Performing Tricks"]
+    },
+    {
+      "id": "archery",
+      "name": "Archery",
+      "category": "Combat",
+      "complex": false,
+      "description": "The ability to use bows and crossbows effectively in combat.",
+      "relatedAttributes": ["AGI", "PER"],
+      "specializations": ["Longbow", "Crossbow", "Compound Bow"]
+    },
+    {
+      "id": "athletics",
+      "name": "Athletics",
+      "category": "Physical",
+      "complex": false,
+      "description": "The ability to engage in sports and physical activities, including running, climbing, swimming, and tumbling.",
+      "relatedAttributes": ["AGI", "FIT"],
+      "specializations": ["Running", "Climbing", "Swimming", "Break Fall"]
+    },
+    {
+      "id": "business",
+      "name": "Business",
+      "category": "Knowledge",
+      "complex": true,
+      "description": "The ability to manage business affairs, including finance, management, economics, and accounting.",
+      "relatedAttributes": ["INF", "KNO"],
+      "specializations": ["Finance", "Management", "Foreign Trade", "Accounting", "Economics"]
+    },
+    {
+      "id": "combat-sense",
+      "name": "Combat Sense",
+      "category": "Combat",
+      "complex": false,
+      "description": "Staying alert under fire. Used for initiative and for noticing ambushes.",
+      "relatedAttributes": ["PER", "KNO"],
+      "specializations": ["Urban", "Space", "Zero-G", "Night-time", "Ambushes"]
+    },
+{
+      "id": "communications",
+      "name": "Communications",
+      "category": "Technical",
+      "complex": true,
+      "description": "The ability to operate and maintain communication systems and equipment.",
+      "relatedAttributes": ["KNO", "CRE"],
+      "specializations": ["Space Comms", "Laser Comms", "Radio", "Cryptography"]
+    },
+    {
+      "id": "craft",
+      "name": "Craft",
+      "category": "Artistic",
+      "complex": false,
+      "description": "Making useful or beautiful things by hand.",
+      "relatedAttributes": ["CRE", "KNO"],
+      "fieldPrompt": "Which craft?",
+      "fields": ["Cooking", "Metalwork", "Woodcraft", "Jewelry", "Grooming", "Weaving"],
+      "specializations": ["Commercial"]
+    },
+    {
+      "id": "defense",
+      "name": "Defense",
+      "category": "Combat",
+      "complex": false,
+      "description": "The ability to avoid incoming attacks by using cover or dodging.",
+      "relatedAttributes": ["AGI", "PER"],
+      "specializations": ["Unarmed", "Melee Attacks", "Ranged Attacks", "Zero-G Combat"]
+    },
+    {
+      "id": "demolition-traps",
+      "name": "Demolition/Traps",
+      "category": "Technical",
+      "complex": true,
+      "description": "The ability to set, disarm, and handle explosives and traps.",
+      "relatedAttributes": ["KNO", "PER"],
+      "specializations": ["Explosives", "Traps", "Disarming"]
+    },
+    {
+      "id": "disguise",
+      "name": "Disguise",
+      "category": "Social",
+      "complex": false,
+      "description": "The ability to alter one's appearance to avoid recognition.",
+      "relatedAttributes": ["CRE", "INF"],
+      "specializations": ["Makeup", "Costumes", "Impersonation"]
+    },
+    {
+      "id": "etiquette",
+      "name": "Etiquette",
+      "category": "Social",
+      "complex": false,
+      "description": "The ability to behave appropriately in social situations.",
+      "relatedAttributes": ["INF", "KNO"],
+      "fieldPrompt": "Which circles?",
+      "fields": ["High Society", "Military", "Corporate", "Street", "Bureaucracy"],
+      "specializations": ["Ceremonies", "Banquets"]
+    },
+    {
+      "id": "forgery",
+      "name": "Forgery",
+      "category": "Technical",
+      "complex": true,
+      "description": "The ability to create or detect forged documents and items.",
+      "relatedAttributes": ["CRE", "PER"],
+      "fieldPrompt": "What do you forge?",
+      "fields": ["Documents", "Art", "Currency", "Electronic Records"],
+      "specializations": ["Handwriting", "Detection"]
+    },
+    {
+      "id": "gambling",
+      "name": "Gambling",
+      "category": "Social",
+      "complex": false,
+      "description": "The ability to play games of chance and bluff effectively.",
+      "relatedAttributes": ["PER", "INF"],
+      "specializations": ["Poker", "Dice Games", "Card Counting"]
+    },
+    {
+      "id": "gunnery",
+      "name": "Gunnery",
+      "category": "Combat",
+      "complex": true,
+      "description": "The ability to operate mounted or vehicle-based weapon systems.",
+      "relatedAttributes": ["PER", "KNO"],
+      "fieldPrompt": "Which vehicle type?",
+      "fields": ["Ground", "Naval", "Air", "Space"],
+      "specializations": ["Projectile Weapons", "Missiles", "Energy Weapons", "Vehicle Model"]
+    },
+{
+      "id": "gunnery-exo",
+      "name": "Gunnery (Exo)",
+      "category": "Space Operations",
+      "complex": true,
+      "description": "The ability to operate weapon systems mounted on Exo-Armor units.",
+      "relatedAttributes": ["PER", "KNO"],
+      "specializations": ["Beam Weapons", "Projectile Weapons", "Missiles", "Zero-G"]
+    },
+    {
+      "id": "hand-to-hand",
+      "name": "Hand-to-Hand Combat",
+      "category": "Combat",
+      "complex": false,
+      "description": "Close-quarters combat training.",
+      "relatedAttributes": ["AGI", "FIT"],
+      "specializations": ["Striking", "Grappling", "Tripping", "Throwing"]
+    },
+    {
+      "id": "investigation",
+      "name": "Investigation",
+      "category": "Knowledge",
+      "complex": false,
+      "description": "Digging up facts about people, places and events.",
+      "relatedAttributes": ["PER", "KNO"],
+      "specializations": ["Searching", "Surveillance", "Forensics"]
+    },
+    {
+      "id": "language",
+      "name": "Language",
+      "category": "Knowledge",
+      "complex": false,
+      "description": "Speaking, reading and writing other languages. Each step of Complexity doubles how many you know.",
+      "relatedAttributes": ["CRE", "KNO"],
+      "fieldPrompt": "Which languages?",
+      "fields": ["English", "Chinese", "Russian", "Spanish", "Japanese"],
+      "specializations": ["Dialect", "Technical Jargon"]
+    },
+{
+      "id": "leadership",
+      "name": "Leadership",
+      "category": "Social",
+      "complex": false,
+      "description": "Getting others to follow, whether through example, authority or a good speech.",
+      "relatedAttributes": ["INF", "PER"],
+      "specializations": ["Military", "Political", "Business", "Crisis Management"]
+    },
+    {
+      "id": "medicine",
+      "name": "Medicine",
+      "category": "Technical",
+      "complex": true,
+      "description": "Diagnosis and treatment of illness and injury.",
+      "relatedAttributes": ["KNO", "PER"],
+      "specializations": ["First Aid", "Surgery", "Pharmacology"]
+    },
+{
+      "id": "melee",
+      "name": "Melee",
+      "category": "Combat",
+      "complex": false,
+      "description": "Fighting up close with knives, batons and improvised weapons.",
+      "relatedAttributes": ["AGI", "FIT"],
+      "specializations": ["Knives", "Batons", "Improvised Weapons"]
+    },
+    {
+      "id": "natural-sciences",
+      "name": "Natural Sciences",
+      "category": "Knowledge",
+      "specializeAbove": 3,
+      "complex": true,
+      "description": "Knowledge of scientific disciplines like physics, chemistry, biology, etc.",
+      "relatedAttributes": ["CRE", "KNO"],
+      "fieldPrompt": "Which field?",
+      "fields": ["Earth", "Life", "Physical"],
+      "specializations": ["Physics", "Chemistry", "Biology", "Geology", "Astronomy"]
+    },
+    {
+      "id": "navigation-space",
+      "name": "Navigation (Space)",
+      "category": "Space Operations",
+      "complex": true,
+      "description": "The ability to plot courses and determine position in space.",
+      "relatedAttributes": ["CRE", "KNO"],
+      "specializations": ["Solar System", "Jovian Region", "Near Earth Space", "Asteroid Belt"]
+    },
+    {
+      "id": "negotiation",
+      "name": "Negotiation",
+      "category": "Social",
+      "complex": false,
+      "description": "The ability to influence decisions in bargaining or transactions.",
+      "relatedAttributes": ["INF", "PER"],
+      "specializations": ["Business", "Diplomacy", "Haggling", "Crisis Negotiation"]
+    },
+    {
+      "id": "notice",
+      "name": "Notice",
+      "category": "Physical",
+      "complex": false,
+      "description": "Picking up on details most people miss.",
+      "relatedAttributes": ["PER", "KNO"],
+      "specializations": ["Visual", "Auditory", "Space Environment", "Body Language"]
+    },
+    {
+      "id": "personal-flight-device",
+      "name": "Personal Flight Device",
+      "category": "Space Operations",
+      "complex": false,
+      "description": "The ability to use and control personal flight devices like EVA units.",
+      "relatedAttributes": ["AGI", "FIT"],
+      "specializations": ["EVA", "Thruster Pack", "Emergency Evacuation"]
+    },
+    {
+      "id": "pilot-ground",
+      "name": "Pilot (Ground)",
+      "category": "Physical",
+      "complex": false,
+      "description": "The ability to control and maneuver ground vehicles.",
+      "relatedAttributes": ["AGI", "PER"],
+      "specializations": ["Wheeled Vehicles", "Tracked Vehicles", "Hover Vehicles"]
+    },
+    {
+      "id": "pilot-air",
+      "name": "Pilot (Air)",
+      "category": "Space Operations",
+      "complex": true,
+      "description": "The ability to pilot atmospheric aircraft.",
+      "relatedAttributes": ["AGI", "PER"],
+      "specializations": ["VTOL", "Fixed Wing", "Rotary Wing"]
+    },
+    {
+      "id": "pilot-space",
+      "name": "Pilot (Space)",
+      "category": "Space Operations",
+      "complex": true,
+      "description": "The ability to pilot spacecraft in the vacuum of space.",
+      "relatedAttributes": ["AGI", "PER"],
+      "specializations": ["Shuttles", "Interceptors", "Capital Ships", "Freighters"]
+    },
+    {
+      "id": "small-arms",
+      "name": "Small Arms",
+      "category": "Combat",
+      "complex": false,
+      "description": "Shooting and maintaining personal firearms.",
+      "relatedAttributes": ["AGI", "PER"],
+      "specializations": ["Pistols", "Rifles", "SMGs", "Zero-G Combat"]
+    },
+    {
+      "id": "stealth",
+      "name": "Stealth",
+      "category": "Physical",
+      "complex": false,
+      "description": "The ability to move silently and avoid detection.",
+      "relatedAttributes": ["AGI", "PER"],
+      "specializations": ["Urban", "Wilderness", "Zero-G"]
+    },
+{
+      "id": "streetwise",
+      "name": "Streetwise",
+      "category": "Social",
+      "complex": false,
+      "description": "Knowledge of the underground elements of society and how to interact with them.",
+      "relatedAttributes": ["INF", "PER"],
+      "specializations": ["Criminal Organizations", "Black Market", "Information Gathering"]
+    },
+    {
+      "id": "social-sciences",
+      "name": "Social Sciences",
+      "category": "Knowledge",
+      "specializeAbove": 3,
+      "complex": true,
+      "description": "Knowledge of humanities disciplines like history, psychology, sociology, etc.",
+      "relatedAttributes": ["KNO", "INF"],
+      "fieldPrompt": "Which field?",
+      "fields": ["History", "Psychology", "Sociology", "Political Science", "Law"],
+      "specializations": ["Specific Era", "Specific Culture"]
+    },
+    {
+      "id": "survival",
+      "name": "Survival",
+      "category": "Survival",
+      "complex": false,
+      "description": "The ability to endure and thrive in harsh environments.",
+      "relatedAttributes": ["FIT", "KNO"],
+      "fieldPrompt": "Which environments?",
+      "fields": ["Desert", "Arctic", "Jungle", "Urban"],
+      "specializations": ["Foraging", "Shelter"]
+    },
+{
+      "id": "technical-sciences",
+      "name": "Technical Sciences",
+      "category": "Technical",
+      "specializeAbove": 3,
+      "complex": true,
+      "description": "Knowledge of technical fields like computer science, electronics, mechanics, etc.",
+      "relatedAttributes": ["CRE", "KNO"],
+      "fieldPrompt": "Which field?",
+      "fields": ["Computers", "Electronics", "Mechanics"],
+      "specializations": ["Programming", "Security Systems", "Robotics", "Locks"]
+    },
+    {
+      "id": "zero-g",
+      "name": "Zero-G",
+      "category": "Space Operations",
+      "complex": true,
+      "description": "Moving, working and fighting while weightless.",
+      "relatedAttributes": ["FIT", "KNO"],
+      "specializations": ["Rapid Movements", "Delicate Movements", "Melee", "Ranged Combat"]
+    },
+    {
+      "id": "heavy-weapons",
+      "name": "Heavy Weapons",
+      "category": "Combat",
+      "complex": false,
+      "description": "Firing and maintaining portable heavy weapons: machineguns, mortars, missile launchers.",
+      "relatedAttributes": ["PER", "KNO"],
+      "specializations": ["Machineguns", "Mortars", "Grenade Launchers", "Missiles"]
+    },
+    {
+      "id": "information-warfare",
+      "name": "Information Warfare",
+      "category": "Technical",
+      "complex": false,
+      "description": "Sensors, electronic countermeasures, jamming and codes.",
+      "relatedAttributes": ["INF", "CRE", "KNO"],
+      "specializations": ["Sensors", "ECM", "Underwater Sensors", "Comm Jamming"]
+    },
+    {
+      "id": "interrogation",
+      "name": "Interrogation",
+      "category": "Social",
+      "complex": false,
+      "description": "Drawing information out of someone unwilling to give it.",
+      "relatedAttributes": ["APP", "BLD", "INF", "WIL"],
+      "specializations": ["Casual Questioning", "Torture", "Type of Informant"]
+    },
+    {
+      "id": "performance-art",
+      "name": "Performance Art",
+      "category": "Artistic",
+      "complex": false,
+      "description": "Acting, music, dance, singing and other live or recorded performance.",
+      "relatedAttributes": ["CRE", "FIT", "INF", "KNO"],
+      "fieldPrompt": "Which arts?",
+      "fields": ["Acting", "Music", "Dance", "Singing"],
+      "specializations": ["Improvised", "Tragedy", "Comedy"]
+    },
+    {
+      "id": "riding",
+      "name": "Riding",
+      "category": "Physical",
+      "complex": false,
+      "description": "Controlling and caring for a riding animal.",
+      "relatedAttributes": ["AGI", "FIT", "KNO"],
+      "specializations": ["Specific Animal", "Racing", "Dressage"]
+    },
+    {
+      "id": "seduction",
+      "name": "Seduction",
+      "category": "Social",
+      "complex": false,
+      "description": "Swaying others through looks and charm.",
+      "relatedAttributes": ["APP", "INF", "KNO"],
+      "specializations": ["Eye Contact", "Specific Style"]
+    },
+    {
+      "id": "sleight-of-hand",
+      "name": "Sleight-of-Hand",
+      "category": "Physical",
+      "complex": false,
+      "description": "Subtle hand movements for palming, picking pockets or stage magic.",
+      "relatedAttributes": ["AGI", "PER"],
+      "specializations": ["Pickpocket", "Magic Tricks", "Shoplifting"]
+    },
+    {
+      "id": "teaching",
+      "name": "Teaching",
+      "category": "Social",
+      "complex": false,
+      "description": "Passing knowledge and expertise on to others.",
+      "relatedAttributes": ["CRE", "KNO"],
+      "specializations": ["Any other skill"]
+    },
+    {
+      "id": "tinker",
+      "name": "Tinker",
+      "category": "Technical",
+      "complex": false,
+      "description": "Jury-rigging and improvised repairs. The results only last as long as they are needed.",
+      "relatedAttributes": ["CRE", "PER", "KNO"],
+      "specializations": ["Vehicles", "Weapons", "Appliances", "Computers"]
+    },
+    {
+      "id": "throwing",
+      "name": "Throwing",
+      "category": "Combat",
+      "complex": false,
+      "description": "Throwing objects accurately, including grenades.",
+      "relatedAttributes": ["AGI", "KNO"],
+      "specializations": ["Knives", "Javelins", "Balls", "Grenades", "Darts"]
+    },
+    {
+      "id": "trivia-lore",
+      "name": "Trivia/Lore",
+      "category": "Knowledge",
+      "complex": false,
+      "description": "Recalling obscure but useful facts about one narrow topic.",
+      "relatedAttributes": ["KNO"],
+      "fieldPrompt": "Which topic?",
+      "fields": ["Games", "History", "Cars"],
+      "specializations": ["Sub-category of the topic"]
+    },
+    {
+      "id": "visual-art",
+      "name": "Visual Art",
+      "category": "Artistic",
+      "complex": false,
+      "description": "Painting, drawing, sculpture, calligraphy and other visual arts.",
+      "relatedAttributes": ["CRE", "KNO"],
+      "fieldPrompt": "Which arts?",
+      "fields": ["Painting", "Drawing", "Sculpture", "Calligraphy"],
+      "specializations": ["Improvised", "Specific Medium"]
+    },
+    {
+      "id": "pilot-mecha",
+      "name": "Pilot (Mecha/Exo)",
+      "category": "Space Operations",
+      "complex": true,
+      "description": "Controlling humanoid or limbed vehicles, including exo-armors and exo-suits.",
+      "relatedAttributes": ["AGI", "PER", "KNO"],
+      "specializations": ["Vehicle Model"]
+    },
+    {
+      "id": "pilot-naval",
+      "name": "Pilot (Naval)",
+      "category": "Physical",
+      "complex": true,
+      "description": "Controlling boats and submarines.",
+      "relatedAttributes": ["AGI", "KNO"],
+      "specializations": ["Vehicle Model"]
+    },
+    {
+      "id": "navigation-land",
+      "name": "Navigation (Land)",
+      "category": "Survival",
+      "complex": true,
+      "description": "Tracking position and plotting a course: land.",
+      "relatedAttributes": ["CRE", "KNO"],
+      "specializations": ["Night-time", "Map and Compass", "Star Position", "Terrain Type"]
+    },
+    {
+      "id": "navigation-sea",
+      "name": "Navigation (Sea)",
+      "category": "Survival",
+      "complex": true,
+      "description": "Tracking position and plotting a course: sea.",
+      "relatedAttributes": ["CRE", "KNO"],
+      "specializations": ["Night-time", "Map and Compass", "Star Position"]
+    },
+    {
+      "id": "navigation-air",
+      "name": "Navigation (Air)",
+      "category": "Space Operations",
+      "complex": true,
+      "description": "Tracking position and plotting a course: air.",
+      "relatedAttributes": ["CRE", "KNO"],
+      "specializations": ["Night-time", "Map and Compass", "Star Position"]
+    },
+    {
+      "id": "navigation-urban",
+      "name": "Navigation (Urban)",
+      "category": "Survival",
+      "complex": true,
+      "description": "Tracking position and plotting a course: urban.",
+      "relatedAttributes": ["CRE", "KNO"],
+      "specializations": ["Night-time", "Map and Compass"]
+    }
+  ]
+}

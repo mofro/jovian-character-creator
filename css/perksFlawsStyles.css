@@ -1,0 +1,283 @@
+/**
+ * File: css/perksFlawsStyles.css
+ * Styling for the Perks & Flaws component of the Jovian Chronicles Character Creator
+ */
+
+/* Perks & Flaws Section Container */
+#perks-flaws-container {
+    margin-bottom: 30px;
+}
+
+/* Tabs Navigation */
+.perks-flaws-tabs {
+    display: flex;
+    border-bottom: 2px solid var(--secondary-color, #333e63);
+    margin-bottom: 20px;
+}
+
+.perks-flaws-tabs .tab-btn {
+    padding: 10px 20px;
+    background: none;
+    border: none;
+    border-bottom: 3px solid transparent;
+    font-size: 1rem;
+    font-weight: bold;
+    color: var(--text-color, #333);
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.perks-flaws-tabs .tab-btn:hover {
+    color: var(--primary-color, #1a2d5d);
+}
+
+.perks-flaws-tabs .tab-btn.active {
+    border-bottom-color: var(--primary-color, #1a2d5d);
+    color: var(--primary-color, #1a2d5d);
+}
+
+/* Content Container */
+.perks-flaws-content {
+    margin-bottom: 20px;
+}
+
+/* Controls */
+.perks-flaws-controls {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 15px;
+    margin-bottom: 20px;
+    background-color: var(--section-bg, #e9ecf3);
+    padding: 15px;
+    border-radius: 6px;
+    border: 1px solid var(--border-color, #ccd);
+}
+
+.filter-group {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.filter-group label {
+    font-weight: bold;
+    color: var(--primary-color, #1a2d5d);
+    font-size: 0.9rem;
+}
+
+.filter-group select,
+.filter-group input {
+    padding: 8px 10px;
+    border: 1px solid var(--border-color, #ccd);
+    border-radius: 4px;
+    font-size: 0.95rem;
+}
+
+/* Perks and Flaws List */
+.perks-flaws-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.perks-flaws-item {
+    background-color: var(--section-bg, #e9ecf3);
+    border-radius: 6px;
+    padding: 15px;
+    border: 1px solid var(--border-color, #ccd);
+    transition: all 0.2s ease;
+}
+
+.perks-flaws-item:hover {
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    transform: translateY(-2px);
+}
+
+.perks-flaws-item.selected {
+    border-color: var(--accent-color, #41548f);
+    box-shadow: 0 0 0 1px var(--accent-color, #41548f);
+}
+
+/* Item Header */
+.item-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid var(--border-color, #ccd);
+    padding-bottom: 8px;
+    margin-bottom: 10px;
+}
+
+.item-name {
+    font-weight: bold;
+    margin: 0;
+    color: var(--primary-color, #1a2d5d);
+}
+
+.item-cost,
+.item-value {
+    white-space: nowrap;
+    font-size: 0.9rem;
+    background-color: var(--secondary-color, #333e63);
+    color: var(--primary-light);
+    padding: 3px 8px;
+    border-radius: 12px;
+}
+
+/* Item Description */
+.item-description {
+    font-size: 0.9rem;
+    color: #666;
+    margin-bottom: 15px;
+    line-height: 1.4;
+}
+
+/* Item Controls */
+.item-controls {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+.perks-flaws-item .item-controls,
+.perks-flaws-item .detail-input {
+    margin-top: 8px;
+}
+
+.select-group {
+    flex: 1;
+    min-width: 0;
+}
+
+.cost-select,
+.value-select {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid var(--border-color, #ccd);
+    border-radius: 4px;
+    font-size: 0.9rem;
+}
+
+.action-btn {
+    padding: 8px 15px;
+    border: none;
+    border-radius: 4px;
+    font-weight: bold;
+    color: white;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.add-btn {
+    background-color: var(--accent-color, #41548f);
+}
+
+.add-btn:hover {
+    background-color: var(--primary-color, #1a2d5d);
+}
+
+.remove-btn {
+    background-color: var(--error-color, #e53e3e);
+}
+
+.remove-btn:hover {
+    background-color: #c53030;
+}
+
+.remove-btn.small {
+    padding: 0 6px;
+    font-size: 1rem;
+    margin-left: 8px;
+}
+
+/* Summary Section */
+.perks-flaws-summary {
+    background-color: var(--section-bg, #e9ecf3);
+    border-radius: 6px;
+    padding: 15px;
+    border: 1px solid var(--border-color, #ccd);
+    margin-top: 20px;
+}
+
+.perks-flaws-summary h3 {
+    margin-top: 0;
+    margin-bottom: 15px;
+    color: var(--primary-color, #1a2d5d);
+    border-bottom: 1px solid var(--border-color, #ccd);
+    padding-bottom: 10px;
+}
+
+.selected-perks-flaws {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.selected-perks h4,
+.selected-flaws h4 {
+    margin-top: 0;
+    color: var(--primary-color, #1a2d5d);
+}
+
+.selected-list {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+.selected-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: white;
+    padding: 8px 12px;
+    border-radius: 4px;
+    margin-bottom: 8px;
+}
+
+.empty-item {
+    color: #888;
+    font-style: italic;
+    padding: 8px 0;
+}
+
+.perks-flaws-totals {
+    background-color: white;
+    border-radius: 4px;
+    padding: 15px;
+}
+
+.total-item {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 8px;
+}
+
+.total-net {
+    font-weight: bold;
+    border-top: 1px solid var(--border-color, #ccd);
+    padding-top: 8px;
+    margin-top: 8px;
+}
+
+.no-items-message {
+    grid-column: 1 / -1;
+    padding: 20px;
+    text-align: center;
+    background-color: var(--section-bg, #e9ecf3);
+    border-radius: 6px;
+    color: #666;
+    font-style: italic;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+    .perks-flaws-controls,
+    .perks-flaws-list,
+    .selected-perks-flaws {
+        grid-template-columns: 1fr;
+    }
+}

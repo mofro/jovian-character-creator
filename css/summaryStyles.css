@@ -1,0 +1,49 @@
+/* Character Summary tab */
+.summary-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+}
+
+.summary-section {
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    padding: 15px;
+}
+
+.summary-section h3 {
+    border-bottom: 1px solid var(--border-color);
+    padding-bottom: 8px;
+}
+
+.summary-section dl > div {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 3px 0;
+}
+
+.summary-section dd {
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.summary-empty {
+    color: #666;
+    font-style: italic;
+}
+
+.summary-status {
+    border-left: 4px solid var(--accent-color);
+    background-color: var(--bg-color);
+    padding: 12px 15px;
+    margin-bottom: 20px;
+}
+
+.summary-status.has-problems {
+    border-left-color: var(--warn-color);
+}
+
+.summary-status ul {
+    margin-left: 20px;
+}

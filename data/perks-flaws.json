@@ -1,0 +1,799 @@
+{
+  "perks": [
+    {
+      "id": "accelerated-healing",
+      "name": "Accelerated Healing",
+      "cost": 4,
+      "description": "Wounds close quickly: recovery takes three quarters of the usual time.",
+      "downside": "None"
+    },
+    {
+      "id": "acute-sense-hearing",
+      "name": "Acute Sense: Hearing",
+      "cost": 1,
+      "description": "Exceptional hearing. +1 to Notice tests that rely on sound.",
+      "downside": "Sudden loud noises can momentarily deafen the character."
+    },
+    {
+      "id": "acute-sense-sight",
+      "name": "Acute Sense: Sight",
+      "cost": 1,
+      "description": "Exceptional eyesight. +1 to Notice tests that rely on vision.",
+      "downside": "Sudden bright lights can momentarily blind the character."
+    },
+    {
+      "id": "acute-sense-smell-taste",
+      "name": "Acute Sense: Smell/Taste",
+      "cost": 2,
+      "description": "Exceptional nose and palate. +1 to Notice tests that rely on smell or taste.",
+      "downside": "None"
+    },
+    {
+      "id": "ambidextrous",
+      "name": "Ambidextrous",
+      "cost": 1,
+      "description": "Both hands are equally capable, so there is no off-hand penalty.",
+      "downside": "None"
+    },
+    {
+      "id": "animal-companion",
+      "name": "Animal Companion",
+      "cost": {
+        "small-untrainable": 2,
+        "small-obedient": 3,
+        "small-trained": 5,
+        "medium-untrainable": 3,
+        "medium-obedient": 4,
+        "medium-trained": 6,
+        "large-untrainable": 5,
+        "large-obedient": 6,
+        "large-trained": 8
+      },
+      "repeatable": true,
+      "detailPrompt": "What kind, and its name",
+      "description": "A loyal animal with a strong bond to its owner. Bigger and smarter animals cost more.",
+      "downside": "Needs food, space and attention."
+    },
+    {
+      "id": "animal-kinship",
+      "name": "Animal Kinship",
+      "cost": 1,
+      "description": "The character has a 'touch' with animals. Domesticated animals respond well to training, granting +1 to Animal Handling tests.",
+      "downside": "None"
+    },
+    {
+      "id": "common-sense",
+      "name": "Common Sense",
+      "cost": 4,
+      "description": "A knack for thinking ahead. The Gamemaster warns the player before an obvious mistake.",
+      "downside": "None"
+    },
+    {
+      "id": "lucky",
+      "name": "Lucky",
+      "cost": 10,
+      "description": "Once per session, reroll a Fumble or flip the sign of one die roll modifier.",
+      "downside": "None"
+    },
+    {
+      "id": "photographic-memory",
+      "name": "Photographic Memory",
+      "cost": {
+        "rating-1": 2,
+        "rating-2": 4,
+        "rating-3": 6
+      },
+      "description": "Near-perfect recall. Add the rating to Knowledge rolls made to remember something.",
+      "downside": "Bad memories stay just as sharp."
+    },
+    {
+      "id": "thick-skinned",
+      "name": "Thick-Skinned",
+      "cost": 5,
+      "description": "Shrugs off pain. +5 Stamina, which also raises the wound thresholds.",
+      "downside": "None"
+    },
+    {
+      "id": "strong-immune-system",
+      "name": "Strong Immune System",
+      "cost": 3,
+      "description": "The character is especially resistant to diseases and drugs. Gain +1 to Health tests against diseases and drugs.",
+      "downside": "Will also resist beneficial drugs."
+    },
+    {
+      "id": "radiation-resistance",
+      "name": "Radiation Resistance",
+      "cost": 2,
+      "description": "Hardy against radiation. +1 to Health tests to resist it.",
+      "downside": "None"
+    },
+    {
+      "id": "sense-of-direction",
+      "name": "Sense of Direction",
+      "cost": {
+        "2d": 2,
+        "3d": 5
+      },
+      "description": "An inner compass. The 3D version also works in space and underwater.",
+      "downside": "None"
+    },
+    {
+      "id": "military-rank",
+      "name": "Military Rank",
+      "cost": {
+        "enlisted": 2,
+        "junior-nco": 4,
+        "senior-nco": 6,
+        "junior-officer": 8,
+        "senior-officer": 10,
+        "general-officer": 12
+      },
+      "detailPrompt": "Service",
+      "description": "Holds a rank in a national military, with the authority that goes with it.",
+      "downside": "Responsibility: must follow codes of conduct, regulations and orders from superiors."
+    },
+    {
+      "id": "wealthy",
+      "name": "Wealthy",
+      "cost": {
+        "rating-1": 3,
+        "rating-2": 6,
+        "rating-3": 9,
+        "rating-4": 12,
+        "rating-5": 15,
+        "non-renewable-1": 1,
+        "non-renewable-2": 2,
+        "non-renewable-3": 3,
+        "non-renewable-4": 4,
+        "non-renewable-5": 5
+      },
+      "description": "Money to spare: 10,000 credits per rating. Using it lowers the rating by one for a week.",
+      "downside": "Responsibility: maintain fortunes, possible tax audits and lawsuits."
+    },
+    {
+      "id": "authority",
+      "name": "Authority",
+      "cost": 3,
+      "detailPrompt": "Organization",
+      "description": "The character represents the authorities, such as police or a secret service, within a jurisdiction.",
+      "downside": "Responsibility: codes of conduct, duty hours and orders."
+    },
+    {
+      "id": "civilian-rank",
+      "name": "Civilian or Paramilitary Rank",
+      "cost": {
+        "member-minor-group": 0,
+        "member-notable-group": 1,
+        "member-powerful-group": 2,
+        "veteran-member-minor-group": 2,
+        "veteran-member-notable-group": 3,
+        "veteran-member-powerful-group": 4,
+        "senior-nco-or-lieutenant-minor-group": 4,
+        "senior-nco-or-lieutenant-notable-group": 5,
+        "senior-nco-or-lieutenant-powerful-group": 6,
+        "junior-officer-or-assistant-director-minor-group": 6,
+        "junior-officer-or-assistant-director-notable-group": 7,
+        "junior-officer-or-assistant-director-powerful-group": 8,
+        "senior-officer-or-director-minor-group": 8,
+        "senior-officer-or-director-notable-group": 9,
+        "senior-officer-or-director-powerful-group": 10,
+        "general-officer-or-senior-director-minor-group": 10,
+        "general-officer-or-senior-director-notable-group": 11,
+        "general-officer-or-senior-director-powerful-group": 12
+      },
+      "repeatable": true,
+      "detailPrompt": "Organization",
+      "description": "The character holds a position in a powerful civilian or paramilitary organization. The cost depends on the station and on the influence of the group.",
+      "downside": "Responsibility: must follow the rules and orders of the organization."
+    },
+    {
+      "id": "connections-allies",
+      "name": "Connections: Ally",
+      "cost": {
+        "rating-3": 3,
+        "rating-4": 4,
+        "rating-5": 5,
+        "rating-6": 6,
+        "rating-7": 7
+      },
+      "repeatable": true,
+      "detailPrompt": "Who is it?",
+      "description": "A friend who will take real risks to help. More useful allies cost more.",
+      "downside": "Allies call on the character for help in return."
+    },
+    {
+      "id": "connections-contacts",
+      "name": "Connections: Contact",
+      "cost": {
+        "rating-1": 1,
+        "rating-2": 2,
+        "rating-3": 3,
+        "rating-4": 4,
+        "rating-5": 5
+      },
+      "repeatable": true,
+      "detailPrompt": "Who is it?",
+      "description": "A source of information or gear who stays out of danger. More useful contacts cost more.",
+      "downside": "Contacts expect payment or favors."
+    },
+    {
+      "id": "double-jointed",
+      "name": "Double Jointed",
+      "cost": 3,
+      "description": "The character can fit into half the usual space and slip out of restraints. Gain +1 to escape tests.",
+      "downside": "None"
+    },
+    {
+      "id": "fake-identity",
+      "name": "Fake Identity",
+      "cost": 3,
+      "repeatable": true,
+      "detailPrompt": "Assumed name",
+      "description": "The character has a second, fully documented life with its own home, job and papers.",
+      "downside": "The identity takes time and money to maintain."
+    },
+    {
+      "id": "famous",
+      "name": "Famous",
+      "cost": {
+        "rating-1": 1,
+        "rating-2": 2,
+        "rating-3": 3,
+        "rating-4": 4,
+        "rating-5": 5,
+        "rating-6": 6,
+        "rating-7": 7
+      },
+      "detailPrompt": "For what?",
+      "description": "People recognize and readily help the character. 1 is a local celebrity, 7 is world famous.",
+      "downside": "Lack of anonymity: may be recognized anywhere."
+    },
+    {
+      "id": "favor",
+      "name": "Favor",
+      "cost": {
+        "20000-credits-or-key-favor": 1,
+        "50000-credits-or-multiple-favors": 2,
+        "75000-credits-or-major-boon": 3,
+        "150000-credits-or-multiple-boons": 4,
+        "500000-credits-or-life-boon": 5
+      },
+      "repeatable": true,
+      "detailPrompt": "Who owes it?",
+      "description": "An influential person or group is in the character’s debt.",
+      "downside": "The debtor may resent being taken advantage of."
+    },
+    {
+      "id": "immunity",
+      "name": "Immunity",
+      "cost": 1,
+      "repeatable": true,
+      "detailPrompt": "To what?",
+      "description": "One particular drug, poison or disease has no effect.",
+      "downside": "Only if the immunity is to a beneficial drug."
+    },
+    {
+      "id": "influence",
+      "name": "Influence",
+      "cost": {
+        "rating-2": 2,
+        "rating-3": 3,
+        "rating-4": 4,
+        "rating-5": 5,
+        "rating-6": 6
+      },
+      "repeatable": true,
+      "detailPrompt": "Over what?",
+      "description": "The character carries prestige in one social, political or professional sphere. Gain +1 to INF tests there for every 2 points.",
+      "downside": "Notoriety: others in the field may seek out or target the character."
+    },
+    {
+      "id": "intuition",
+      "name": "Intuition",
+      "cost": 4,
+      "description": "The character gets uncanny hunches. The Gamemaster may allow CRE rolls for insight even without clues.",
+      "downside": "Fumbled rolls give extremely poor guesses."
+    },
+    {
+      "id": "light-sleeper",
+      "name": "Light Sleeper",
+      "cost": 5,
+      "description": "The character wakes at the slightest noise and cannot be surprised while asleep.",
+      "downside": "Noisy places make for a poor night of sleep."
+    },
+    {
+      "id": "longevity",
+      "name": "Longevity",
+      "cost": 3,
+      "description": "Past mid-life, the character looks and feels like someone half their age.",
+      "downside": "Outliving friends and loved ones."
+    },
+    {
+      "id": "machine-touch",
+      "name": "Machine-Touch",
+      "cost": 5,
+      "description": "Any repair task on machinery or devices counts as Complexity 1.",
+      "downside": "None"
+    },
+    {
+      "id": "perfect-pitch",
+      "name": "Perfect Pitch",
+      "cost": 5,
+      "description": "Hears at once whether a note is true. +1 to tasks involving music or sound.",
+      "downside": "None"
+    },
+    {
+      "id": "property",
+      "name": "Property",
+      "cost": {
+        "rating-1": 1,
+        "rating-2": 2,
+        "rating-3": 3,
+        "rating-4": 4,
+        "rating-5": 5,
+        "rating-6": 6,
+        "rating-7": 7,
+        "rating-8": 8,
+        "rating-9": 9
+      },
+      "repeatable": true,
+      "detailPrompt": "What is it?",
+      "description": "A substantial and useful possession. 1-2 is a small item, 3 a small vehicle, 6 a nightclub, 9 a large estate.",
+      "downside": "Upkeep, and the risk of theft or confiscation."
+    },
+    {
+      "id": "quick-learner",
+      "name": "Quick Learner",
+      "cost": 2,
+      "description": "Learning from a tutor takes one month less, and the tutor gains +1 to the Teaching test.",
+      "downside": "None"
+    },
+    {
+      "id": "sense-of-time",
+      "name": "Sense of Time",
+      "cost": 2,
+      "description": "A reliable inner clock: knows the hour and how long things have taken.",
+      "downside": "None"
+    },
+    {
+      "id": "subordinates",
+      "name": "Subordinate",
+      "cost": {
+        "rating-1": 1,
+        "rating-2": 2,
+        "rating-3": 3,
+        "rating-4": 4,
+        "rating-5": 5,
+        "rating-6": 6,
+        "rating-7": 7,
+        "rating-8": 8,
+        "rating-9": 9,
+        "rating-10": 10
+      },
+      "repeatable": true,
+      "detailPrompt": "Who is it?",
+      "description": "A faithful servant, bodyguard or assistant. Costs 1 point per 5 Character or Skill Points the subordinate has.",
+      "downside": "Responsibility: they must be paid and may ask for help."
+    }
+  ],
+  "flaws": [
+    {
+      "id": "addiction",
+      "name": "Addiction",
+      "value": -3,
+      "repeatable": true,
+      "detailPrompt": "To what?",
+      "description": "Dependent on a substance or activity, and needs it regularly.",
+      "upside": "None"
+    },
+    {
+      "id": "age-young",
+      "name": "Age: Young",
+      "value": -4,
+      "description": "The character is a teenager (13-16 years) or younger, with limits on freedom of movement and how seriously others take their opinions.",
+      "upside": "Juvenile misbehavior may be forgiven."
+    },
+    {
+      "id": "age-old",
+      "name": "Age: Old",
+      "value": -2,
+      "description": "The character is a senior citizen (65+ years), with potential health problems and mobility issues.",
+      "upside": "May benefit from respect from younger characters."
+    },
+    {
+      "id": "amnesiac",
+      "name": "Amnesiac",
+      "value": -4,
+      "description": "Remembers nothing from before the last few days or weeks.",
+      "upside": "Possible unknown allies or skills from past life."
+    },
+    {
+      "id": "animal-antipathy",
+      "name": "Animal Antipathy",
+      "value": -2,
+      "description": "Animals react badly. -1 to Animal Handling tests, and wild animals attack more readily.",
+      "upside": "None"
+    },
+    {
+      "id": "bad-luck",
+      "name": "Bad Luck",
+      "value": -5,
+      "description": "Once per game, the GM may alter one die result or let an opponent reroll a Fumble.",
+      "upside": "None"
+    },
+    {
+      "id": "bloodlust",
+      "name": "Bloodlust",
+      "value": -4,
+      "description": "The character always tries to kill opponents by any means possible, never accepting surrender, nor surrendering themselves.",
+      "upside": "None"
+    },
+    {
+      "id": "code-of-honor",
+      "name": "Code of Honor",
+      "value": {
+        "minor": -1,
+        "moderate": -2,
+        "strict": -3,
+        "extreme": -4
+      },
+      "detailPrompt": "Which code?",
+      "description": "Keeps to strict principles, whatever the cost.",
+      "upside": "Honorable people may respect it."
+    },
+    {
+      "id": "criminal-background",
+      "name": "Criminal Background",
+      "value": {
+        "minor": -1,
+        "major": -2
+      },
+      "description": "A past crime still gets in the way of jobs and respect.",
+      "upside": "Criminal contacts can occasionally be useful."
+    },
+    {
+      "id": "curse",
+      "name": "Curse",
+      "value": {
+        "minor": -2,
+        "moderate": -4,
+        "severe": -6
+      },
+      "repeatable": true,
+      "detailPrompt": "Which part of life?",
+      "description": "Something in life keeps going wrong: love, work, friends or money.",
+      "upside": "None"
+    },
+    {
+      "id": "dependent",
+      "name": "Dependent",
+      "value": {
+        "powerful": -1,
+        "moderate": -2,
+        "weak": -3,
+        "very-weak": -4
+      },
+      "repeatable": true,
+      "detailPrompt": "Who is it?",
+      "description": "Responsible for someone who needs care and protection, such as a child or relative.",
+      "upside": "Sometimes they can help in return."
+    },
+    {
+      "id": "destitute",
+      "name": "Destitute",
+      "value": -2,
+      "description": "Little money and no steady income. Anything past the basics takes special effort.",
+      "upside": "None"
+    },
+    {
+      "id": "flashbacks",
+      "name": "Flashbacks",
+      "value": -2,
+      "description": "Stress can bring the past rushing back. Pass a WIL or PSY test to keep acting.",
+      "upside": "None"
+    },
+    {
+      "id": "goal",
+      "name": "Goal",
+      "value": -3,
+      "repeatable": true,
+      "detailPrompt": "What is it?",
+      "description": "Obsessed with achieving one great ambition.",
+      "upside": "Strong motivation"
+    },
+    {
+      "id": "heavy-sleeper",
+      "name": "Heavy Sleeper",
+      "value": -2,
+      "description": "Hard to rouse. -3 to tests to wake up when there is danger.",
+      "upside": "None"
+    },
+    {
+      "id": "lame",
+      "name": "Lame",
+      "value": {
+        "temporary": -2,
+        "permanent": -6
+      },
+      "description": "Leg trouble. -1 to skill tests that involve moving around.",
+      "upside": "None"
+    },
+    {
+      "id": "one-armed",
+      "name": "One-Armed",
+      "value": {
+        "temporary": -2,
+        "permanent": -5
+      },
+      "description": "Has only one arm. -1 to skill tests that need two hands.",
+      "upside": "None"
+    },
+    {
+      "id": "poor-senses",
+      "name": "Poor Senses",
+      "value": {
+        "hearing": -1,
+        "sight": -1,
+        "smell-taste": -1,
+        "blind-temporary": -2,
+        "deaf-temporary": -2,
+        "blind-permanent": -8,
+        "deaf-permanent": -8
+      },
+      "repeatable": true,
+      "description": "The character has especially poor senses, suffering a -1 penalty to all related Notice tests.",
+      "upside": "None"
+    },
+    {
+      "id": "radiation-vulnerability",
+      "name": "Radiation Vulnerability",
+      "value": -2,
+      "description": "Radiation hits harder. -1 to Health tests to resist it.",
+      "upside": "None"
+    },
+    {
+      "id": "slow-healing",
+      "name": "Slow Healing",
+      "value": -4,
+      "description": "Injuries take half again as long to heal.",
+      "upside": "None"
+    },
+    {
+      "id": "slow-learner",
+      "name": "Slow Learner",
+      "value": -2,
+      "description": "Formal lessons do not stick. Training takes an extra month.",
+      "upside": "None"
+    },
+    {
+      "id": "thin-skinned",
+      "name": "Thin-Skinned",
+      "value": -4,
+      "description": "Feels pain keenly. -5 Stamina, which also lowers the wound thresholds.",
+      "upside": "None"
+    },
+    {
+      "id": "wanted",
+      "name": "Wanted",
+      "value": {
+        "minor": -1,
+        "moderate": -3,
+        "severe": -5
+      },
+      "repeatable": true,
+      "detailPrompt": "By whom?",
+      "description": "Hunted by dangerous people with terrible timing.",
+      "upside": "Fellow fugitives may lend a hand."
+    },
+    {
+      "id": "weak-immune-system",
+      "name": "Weak Immune System",
+      "value": -3,
+      "description": "The character is especially vulnerable to diseases and drugs. -1 penalty to Health tests against diseases and drugs.",
+      "upside": "Less resistance to beneficial drugs."
+    },
+    {
+      "id": "beliefs",
+      "name": "Beliefs",
+      "value": {
+        "rating-1": -1,
+        "rating-2": -2,
+        "rating-3": -3
+      },
+      "repeatable": true,
+      "detailPrompt": "Which belief?",
+      "description": "The character firmly believes something that invites ridicule or leads to risks. The value depends on the belief.",
+      "upside": "May attract allies who share the conviction."
+    },
+    {
+      "id": "debt",
+      "name": "Debt",
+      "value": {
+        "20000-credits-or-key-favor": -1,
+        "50000-credits-or-multiple-favors": -2,
+        "75000-credits-or-major-boon": -3,
+        "150000-credits-or-multiple-boons": -4,
+        "500000-credits-or-life-boon": -5
+      },
+      "repeatable": true,
+      "detailPrompt": "Owed to whom?",
+      "description": "Owes a debt that eats up time or money.",
+      "upside": "The creditor may occasionally help."
+    },
+    {
+      "id": "dedicated",
+      "name": "Dedicated",
+      "value": {
+        "rating-1": -1,
+        "rating-2": -2,
+        "rating-3": -3
+      },
+      "repeatable": true,
+      "detailPrompt": "To what cause?",
+      "description": "The character follows the ideals of a cause whenever possible. The value depends on its demands.",
+      "upside": "Others who share the cause may help."
+    },
+    {
+      "id": "infamous",
+      "name": "Infamous",
+      "value": {
+        "rating-1": -1,
+        "rating-2": -2,
+        "rating-3": -3,
+        "rating-4": -4
+      },
+      "detailPrompt": "For what?",
+      "description": "Known for all the wrong reasons. A worse reputation is worth more.",
+      "upside": "Fear: a terrible reputation can intimidate."
+    },
+    {
+      "id": "insomniac",
+      "name": "Insomniac",
+      "value": -1,
+      "description": "The character sleeps badly and is constantly tired.",
+      "upside": "None"
+    },
+    {
+      "id": "liar",
+      "name": "Liar",
+      "value": {
+        "liar": -1,
+        "mythomaniac": -5
+      },
+      "description": "A liar lies whenever it is convenient. A mythomaniac cannot tell the truth at all.",
+      "upside": "None"
+    },
+    {
+      "id": "mechanical-ineptitude",
+      "name": "Mechanical Ineptitude",
+      "value": -5,
+      "description": "Machines never cooperate. Using or repairing them is always Complexity 3.",
+      "upside": "None"
+    },
+    {
+      "id": "motion-sickness",
+      "name": "Motion Sickness",
+      "value": {
+        "rating-1": -1,
+        "rating-2": -2,
+        "rating-3": -3,
+        "rating-4": -4,
+        "rating-5": -5
+      },
+      "description": "Queasy in vehicles and free fall. Subtract the rating from all tests there.",
+      "upside": "None"
+    },
+    {
+      "id": "nemesis",
+      "name": "Nemesis",
+      "value": {
+        "rating-1": -1,
+        "rating-2": -2,
+        "rating-3": -3,
+        "rating-4": -4,
+        "rating-5": -5,
+        "rating-6": -6,
+        "rating-7": -7,
+        "rating-8": -8,
+        "rating-9": -9,
+        "rating-10": -10
+      },
+      "repeatable": true,
+      "detailPrompt": "Who is it?",
+      "description": "A lasting rival or enemy, worth 1 point for every 10 Character or Skill Points they have.",
+      "upside": "Their other enemies make natural allies."
+    },
+    {
+      "id": "obligation",
+      "name": "Obligation",
+      "value": {
+        "rating-1": -1,
+        "rating-2": -2,
+        "rating-3": -3
+      },
+      "repeatable": true,
+      "detailPrompt": "To whom?",
+      "description": "The character has duties to an employer or another person. The value depends on severity and frequency.",
+      "upside": "Superiors and colleagues can be useful contacts."
+    },
+    {
+      "id": "paranoid",
+      "name": "Paranoid",
+      "value": -3,
+      "description": "The character believes in a conspiracy to cause them harm, and that doubters are part of it.",
+      "upside": "None"
+    },
+    {
+      "id": "phobia",
+      "name": "Phobia",
+      "value": {
+        "mild-uncommon": -1,
+        "mild": -2,
+        "severe-uncommon": -3,
+        "severe": -4
+      },
+      "repeatable": true,
+      "detailPrompt": "Of what?",
+      "description": "An unreasonable fear. Mild gives -1 to actions near its object; severe also needs a WIL test to function. Worth 1 less if the object is uncommon in the campaign.",
+      "upside": "None"
+    },
+    {
+      "id": "quirk",
+      "name": "Quirks",
+      "value": {
+        "one": -1,
+        "two": -2
+      },
+      "detailPrompt": "Which quirks?",
+      "description": "Small habits or personality flaws. Only the first two are worth points.",
+      "upside": "None"
+    },
+    {
+      "id": "secret",
+      "name": "Secret",
+      "value": {
+        "rating-2": -2,
+        "rating-3": -3
+      },
+      "repeatable": true,
+      "detailPrompt": "What is it?",
+      "description": "Something in the past must stay hidden. The value depends on its gravity.",
+      "upside": "None"
+    },
+    {
+      "id": "sickly",
+      "name": "Sickly",
+      "value": {
+        "rating-1": -1,
+        "rating-2": -2,
+        "rating-3": -3,
+        "rating-4": -4,
+        "rating-5": -5,
+        "rating-6": -6,
+        "rating-7": -7
+      },
+      "detailPrompt": "Which illness?",
+      "description": "Suffers from a lasting illness. Graver illnesses are worth more.",
+      "upside": "None"
+    },
+    {
+      "id": "social-stigma",
+      "name": "Social Stigma",
+      "value": {
+        "rating-1": -1,
+        "rating-2": -2,
+        "rating-3": -3
+      },
+      "detailPrompt": "Which group?",
+      "description": "The character belongs to a group with a bad reputation and may be shunned.",
+      "upside": "Others in the group may cooperate."
+    },
+    {
+      "id": "split-personality",
+      "name": "Split Personality",
+      "value": -7,
+      "description": "Two or more distinct personalities, each with separate mental attributes, perks and flaws.",
+      "upside": "None"
+    }
+  ]
+}
