@@ -74,6 +74,16 @@ test('only repeatable picks repeat, and Poor Senses must differ', () => {
     assert.equal(manager.addFlaw('poor-senses', 'hearing').ok, true);
 });
 
+test('Addiction is worth a third of its rating, and older saves keep their 3 points', () => {
+    const manager = new PerksFlawsManager(perksFlaws, 20);
+    for (const [option, points] of [['rating-3', 1], ['rating-5', 2], ['rating-15', 5]]) {
+        assert.equal(manager.resolve('flaw', 'addiction', option).points, points);
+    }
+    manager.setCharacterPerksFlaws([], [{ id: 'addiction', option: null, detail: 'Coffee' }]);
+    assert.equal(manager.getFlawPoints().used, 3);
+    assert.equal(manager.getCharacterFlaws()[0].detail, 'Coffee');
+});
+
 test('every definition has usable points', () => {
     const values = [...perksFlaws.perks.map(p => p.cost), ...perksFlaws.flaws.map(f => f.value)]
         .flatMap(points => (typeof points === 'object' ? Object.values(points) : [points]));

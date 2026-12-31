@@ -15,7 +15,7 @@ const READABLE_VERSIONS = [1, 2];
 const DEFAULT_SETTING = 'adventurous';
 
 const blankState = setting => ({
-    basic: { name: '', concept: '', faction: '' },
+    basic: { name: '', concept: '', faction: '', nativeLanguage: '' },
     setting,
     attributes: {},
     skills: [],
@@ -53,7 +53,7 @@ export class CharacterState {
     }
 
     /**
-     * @param {Object} basicInfo - Any of name, concept and faction
+     * @param {Object} basicInfo - Any of name, concept, faction and nativeLanguage
      */
     updateBasic(basicInfo) {
         this.state.basic = { ...this.state.basic, ...basicInfo };
@@ -203,7 +203,8 @@ export class CharacterState {
             basic: {
                 name: text(data.basic?.name),
                 concept: text(data.basic?.concept),
-                faction: text(data.basic?.faction)
+                faction: text(data.basic?.faction),
+                nativeLanguage: text(data.basic?.nativeLanguage)
             },
             setting: data.setting,
             attributes: data.attributes && typeof data.attributes === 'object' ? { ...data.attributes } : {},

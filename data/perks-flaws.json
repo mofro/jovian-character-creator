@@ -380,10 +380,26 @@
     {
       "id": "addiction",
       "name": "Addiction",
-      "value": -3,
+      "value": {
+        "rating-2": -1,
+        "rating-3": -1,
+        "rating-4": -1,
+        "rating-5": -2,
+        "rating-6": -2,
+        "rating-7": -2,
+        "rating-8": -3,
+        "rating-9": -3,
+        "rating-10": -3,
+        "rating-11": -4,
+        "rating-12": -4,
+        "rating-13": -4,
+        "rating-14": -5,
+        "rating-15": -5
+      },
+      "defaultOption": "rating-9",
       "repeatable": true,
       "detailPrompt": "To what?",
-      "description": "Dependent on a substance or activity, and needs it regularly.",
+      "description": "Dependent on a substance or activity, and needs it regularly. Worth a third of the addiction or dependence rating. An activity, such as thrill-seeking, is rated 5.",
       "upside": "None"
     },
     {

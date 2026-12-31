@@ -264,6 +264,23 @@ test('version 1 saves still load', async () => {
     assert.deepEqual(data.perks, [{ id: 'connections-allies', option: 'rating-3', detail: '' }]);
 });
 
+test('the native language is free, saved, and better for educated characters', async () => {
+    await page.fill('#character-nativeLanguage', 'Bajoran');
+    await tab('summary');
+    assert.equal(await summary('Bajoran \\(native, free\\)'), '2/1');
+    assert.equal(await footer(), '0/50 (50 remaining)');
+    await tab('attributes');
+    await page.click('#kno-increase');
+    await tab('summary');
+    assert.equal(await summary('Bajoran \\(native, free\\)'), '3/1');
+
+    const data = await saveData();
+    await page.click('#reset-character');
+    assert.equal(await page.inputValue('#character-nativeLanguage'), '');
+    await page.evaluate(saved => window.jovianApp.characterState.loadCharacter(saved), data);
+    assert.equal(await page.inputValue('#character-nativeLanguage'), 'Bajoran');
+});
+
 // The book's own example character, as far as the app's skill and flaw lists allow
 test('Taran, the worked example from the rulebook', async () => {
     for (const code of ['agi', 'fit', 'cre', 'wil', 'per', 'per']) await page.click(`#${code}-increase`);

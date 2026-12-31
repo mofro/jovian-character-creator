@@ -176,7 +176,7 @@
       "name": "Language",
       "category": "Knowledge",
       "complex": false,
-      "description": "Speaking, reading and writing other languages. Each step of Complexity doubles how many you know.",
+      "description": "Speaking, reading and writing other languages. Your native language is free, so set it under Character Information instead. Each step of Complexity doubles how many you know.",
       "relatedAttributes": ["CRE", "KNO"],
       "fieldPrompt": "Which languages?",
       "fields": ["English", "Chinese", "Russian", "Spanish", "Japanese"],
