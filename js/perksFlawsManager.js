@@ -5,7 +5,8 @@
  * Definitions come from data/perks-flaws.json. A perk's `cost` (or a flaw's `value`)
  * is either a number or a map of option key to number. The chosen option is stored by
  * key, because several options can share a price. Definitions marked `repeatable` can be
- * taken more than once; `detailPrompt` asks the player to say who or what a pick is about.
+ * taken more than once; `defaultOption` fills in for saves made before a definition had
+ * options; `detailPrompt` asks the player to say who or what a pick is about.
  */
 
 import { cleanDetail, uniqueKey } from './picks.js';
@@ -160,7 +161,9 @@ export default class PerksFlawsManager {
      */
     setCharacterPerksFlaws(perks = [], flaws = []) {
         const rebuild = (kind, entries) => entries.reduce((picks, saved) => {
-            const entry = this.resolve(kind, saved.id, saved.option, saved.detail);
+            const definition = this.perksFlawsData[`${kind}s`].find(d => d.id === saved.id);
+            const option = saved.option ?? definition?.defaultOption ?? null;
+            const entry = this.resolve(kind, saved.id, option, saved.detail);
             if (entry && !this.isDuplicate(entry, picks)) {
                 picks.push({ ...entry, key: uniqueKey(entry.id, picks) });
             }

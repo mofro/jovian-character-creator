@@ -4,6 +4,7 @@
  */
 
 import { element, entryLabel, signed, skillLabel } from './format.js';
+import { rules } from './rules.js';
 import { findProblems } from './validation.js';
 
 export default class SummaryUI {
@@ -41,10 +42,13 @@ export default class SummaryUI {
                 ['Instant Death', traits.instantDeath],
                 ['System Shock', traits.systemShock]
             ]),
-            this.section('Skills (Level/Complexity)', skills.map(skill => [
+            this.section('Skills (Level/Complexity)', [[
+                `${basic.nativeLanguage || 'Native language'} (native, free)`,
+                `${rules.nativeLanguageLevel(attributes.KNO)}/1`
+            ], ...skills.map(skill => [
                 skill.specializations.length ? `${skillLabel(skill)}: ${skill.specializations.join(', ')}` : skillLabel(skill),
                 `${skill.level}/${skill.complexity}`
-            ]), 'No skills yet'),
+            ])]),
             this.section('Perks', perksFlaws.perks.map(perk => [entryLabel(perk), `${-perk.points} SP`]), 'No perks'),
             this.section('Flaws', perksFlaws.flaws.map(flaw => [entryLabel(flaw), `+${flaw.points} SP`]), 'No flaws'),
             this.section('Points', [

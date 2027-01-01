@@ -37,6 +37,11 @@ export const BOOK_RULES = {
     // Section 2.2: skills such as Language need a field, except in these settings
     settingsWithoutFields: ['cinematic'],
 
+    // Reference section A, Language: everyone gets their native language for free
+    nativeLanguageLevel(knowledge) {
+        return knowledge >= 1 ? 3 : 2;
+    },
+
     // Section 2.2.3
     specializationCost: 5,
 

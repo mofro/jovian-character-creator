@@ -136,7 +136,7 @@ class JovianCharacterCreator {
      */
     setupSaveLoad() {
         const byId = id => document.getElementById(id);
-        const fields = ['name', 'concept', 'faction'];
+        const fields = ['name', 'concept', 'faction', 'nativeLanguage'];
 
         fields.forEach(field => {
             byId(`character-${field}`).addEventListener('input', event => {
